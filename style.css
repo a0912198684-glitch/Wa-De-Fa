@@ -1,0 +1,305 @@
+
+/* 網頁基本設定 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+    background: #f3f7f3;
+    color: #34443a;
+    line-height: 1.6;
+}
+
+/* 網站標題 */
+.header {
+    background: #dcecdf;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    color: #315b40;
+}
+
+/* 主要區域 */
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+/* 圖片 */
+.photo-section {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.photo-section img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.photo-section h2 {
+    color: #315b40;
+    margin-top: 10px;
+}
+
+/* 卡片 */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.card h2,
+.card h3 {
+    color: #315b40;
+    margin-bottom: 15px;
+}
+
+/* 按鈕 */
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    background: #6b9b76;
+    color: white;
+    cursor: pointer;
+    margin: 4px;
+}
+
+button:hover {
+    background: #4e805b;
+}
+
+/* 週次按鈕 */
+.week-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+#weekRange {
+    text-align: center;
+    color: #829185;
+}
+
+/* 星期按鈕 */
+.day-buttons {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 7px;
+    margin: 20px 0;
+}
+
+.day-btn {
+    background: #edf3ed;
+    color: #456b50;
+    padding: 12px 3px;
+}
+
+.day-btn.active {
+    background: #6b9b76;
+    color: white;
+}
+
+.day-btn.today {
+    border: 2px solid #315b40;
+}
+
+.day-btn span {
+    display: block;
+}
+
+/* 日期 */
+#selectedDate {
+    margin-top: 15px;
+}
+
+#selectedDaySummary {
+    color: #829185;
+}
+
+/* 時間設定 */
+.time-inputs {
+    display: flex;
+    align-items: end;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.time-inputs label {
+    flex: 1;
+    min-width: 120px;
+}
+
+/* 輸入框 */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5dfd6;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* 表單標籤 */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* 行程卡片 */
+.event-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin: 10px 0;
+    background: #f7faf7;
+    border-radius: 10px;
+    border-left: 5px solid #6b9b76;
+}
+
+.event-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.event-info p {
+    color: #829185;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.event-time {
+    min-width: 115px;
+    color: #456b50;
+    font-weight: bold;
+}
+
+/* 行程分類顏色 */
+.category-course {
+    border-left-color: #7198cc;
+}
+
+.category-study {
+    border-left-color: #9b83c5;
+}
+
+.category-sport {
+    border-left-color: #e4a45f;
+}
+
+.category-leisure {
+    border-left-color: #d58ba6;
+}
+
+.category-other {
+    border-left-color: #76a88b;
+}
+
+/* 分類說明 */
+.category-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.category-legend span {
+    padding: 7px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.course {
+    background: #e6eef9;
+}
+
+.study {
+    background: #eee9f7;
+}
+
+.sport {
+    background: #fbefdf;
+}
+
+.leisure {
+    background: #f8eaf0;
+}
+
+.other {
+    background: #e7f2e9;
+}
+
+/* 修改和刪除按鈕 */
+.edit-btn {
+    background: #7896b5;
+}
+
+.delete-btn {
+    background: #cf827b;
+}
+
+/* 今日提醒 */
+.reminder-item {
+    background: #f0f6f0;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+
+/* 頁尾 */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #829185;
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .day-buttons {
+        gap: 3px;
+    }
+
+    .day-btn {
+        padding: 8px 2px;
+        font-size: 12px;
+    }
+
+    .event-card {
+        flex-wrap: wrap;
+    }
+
+    .event-time {
+        width: 100%;
+    }
+
+    .week-buttons button {
+        flex: 1;
+        padding: 8px 5px;
+    }
+
+}

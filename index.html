@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weekly Planner 每週行事曆</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>📅 My Weekly Planner</h1>
+    <p>我的每週行程管理中心</p>
+</header>
+
+<main class="container">
+
+    <section class="photo-section">
+        <img src="photo.jpg" alt="生活照片">
+        <h2>Plan Your Week</h2>
+        <p>安排時間，讓生活更有方向。</p>
+    </section>
+
+    <!-- 今日提醒 -->
+    <section class="card">
+        <h2>🔔 今日行程提醒</h2>
+        <p id="todayDate"></p>
+        <div id="todayReminder"></div>
+        <button id="notificationBtn">開啟通知</button>
+        <p id="reminderMessage"></p>
+    </section>
+
+    <!-- 每週行事曆 -->
+    <section class="card">
+        <h2>📆 每週行事曆</h2>
+
+        <div class="week-buttons">
+            <button id="prevWeekBtn">◀ 上週</button>
+            <button id="thisWeekBtn">本週</button>
+            <button id="nextWeekBtn">下週 ▶</button>
+        </div>
+
+        <p id="weekRange"></p>
+
+        <!-- 星期切換 -->
+        <div id="dayButtons" class="day-buttons"></div>
+
+        <h3 id="selectedDate"></h3>
+        <p id="selectedDaySummary"></p>
+
+        <!-- 自訂每日時間 -->
+        <h3>⏰ 自訂每日時間</h3>
+
+        <div class="time-inputs">
+            <label>
+                開始時間
+                <input type="time" id="startHour" value="08:00">
+            </label>
+
+            <label>
+                結束時間
+                <input type="time" id="endHour" value="22:00">
+            </label>
+
+            <button id="applyTimeBtn">套用時間</button>
+        </div>
+
+        <!-- 行程顯示 -->
+        <h3>我的行程</h3>
+        <div id="scheduleList"></div>
+        <p id="emptyMessage">這一天還沒有安排行程。</p>
+    </section>
+
+    <!-- 新增及修改行程 -->
+    <section class="card" id="formSection">
+        <h2 id="formTitle">➕ 新增行程</h2>
+
+        <form id="eventForm">
+
+            <label for="eventName">行程名稱</label>
+            <input type="text" id="eventName"
+                placeholder="例如：數學課" maxlength="60" required>
+
+            <label for="eventDate">日期</label>
+            <input type="date" id="eventDate" required>
+
+            <label for="eventStart">開始時間</label>
+            <input type="time" id="eventStart" required>
+
+            <label for="eventEnd">結束時間</label>
+            <input type="time" id="eventEnd" required>
+
+            <label for="eventCategory">行程分類</label>
+            <select id="eventCategory">
+                <option value="課程">📘 課程</option>
+                <option value="讀書">📖 讀書</option>
+                <option value="運動">🏃 運動</option>
+                <option value="休閒">🎨 休閒</option>
+                <option value="其他">🌱 其他</option>
+            </select>
+
+            <label for="eventNote">備註</label>
+            <textarea id="eventNote" rows="3"
+                placeholder="輸入行程備註..." maxlength="300"></textarea>
+
+            <button type="submit" id="saveEventBtn">儲存行程</button>
+            <button type="button" id="cancelEditBtn" hidden>取消修改</button>
+
+        </form>
+    </section>
+
+    <!-- 分類顏色 -->
+    <section class="card">
+        <h2>🎨 行程分類</h2>
+        <div class="category-legend">
+            <span class="course">課程</span>
+            <span class="study">讀書</span>
+            <span class="sport">運動</span>
+            <span class="leisure">休閒</span>
+            <span class="other">其他</span>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 My Weekly Planner 🌿</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
